@@ -3,7 +3,7 @@ import { getAccessToken, refreshAccessToken, logout } from './auth';
 
 // Determine API base URL with production fallback for Vercel
 const envBase = import.meta.env.VITE_API_BASE_URL;
-const fallbackProdBase = 'https://amritha-heritage-backend.onrender.com/api';
+const fallbackProdBase = 'https://amrithaheritage-backend.onrender.com/api';
 let baseURL = envBase;
 
 // If no env var set, detect production environment and use fallback
